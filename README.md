@@ -54,12 +54,12 @@ This repo is a running log of my DSA practice — organized by topic, updated as
 
 ## 📊 Snapshot
 
-**378 Java files** across the repo.
+**393 Java files** across the repo.
 
 | Topic | Files |
 |---|---|
 | OOP / Java Fundamentals | 75 |
-| LeetCode | 191 |
+| LeetCode | 206 |
 | Arrays | 16 |
 | Recursion | 23 |
 | Searching | 14 |
@@ -75,7 +75,7 @@ This repo is a running log of my DSA practice — organized by topic, updated as
 | Strings | 2 |
 | Pattern | 1 |
 
-**LeetCode breakdown:** Easy 66 · Medium 90 · Hard 35
+**LeetCode breakdown:** Easy 69 · Medium 98 · Hard 39
 
 <details>
 <summary><strong>OOP breakdown (click to expand)</strong></summary>
